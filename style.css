@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f7fa;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: #1e293b;
+    color: white;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background: white;
+}
+
+.hero-left {
+    max-width: 60%;
+}
+
+.hero-left h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.tagline {
+    color: #555;
+    margin: 10px 0;
+}
+
+.contact p {
+    margin: 5px 0;
+}
+
+/* Image (Top Right) */
+.hero-right img {
+    width: 160px;
+    height: 160px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 3px solid #ddd;
+}
+
+/* Sections */
+.container {
+    padding: 30px 40px;
+}
+
+h2 {
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+/* Skills */
+.skills span {
+    display: inline-block;
+    background: #e2e8f0;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 6px;
+}
